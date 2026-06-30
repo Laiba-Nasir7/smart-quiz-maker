@@ -1,0 +1,121 @@
+CS101 C++_Basics Intro_to_C++ Computer_Science 3 10
+Which symbol is used for single line comments in C++?
+//
+/*
+#
+--
+A
+What is the correct syntax to output "Hello World" in C++?
+cout << "Hello World";
+print("Hello World");
+System.out.println("Hello World");
+Console.WriteLine("Hello World");
+A
+Which data type is used to create a variable that should store text?
+string
+txt
+myString
+String
+A
+GK101 General_Knowledge World_Trivia General_Knowledge 3 5
+What is the capital of France?
+Paris
+London
+Berlin
+Madrid
+A
+Which planet is known as the Red Planet?
+Mars
+Venus
+Jupiter
+Saturn
+A
+Water boils at
+True
+False
+-
+-
+A
+MATH101 Basic_Math Algebra_Basics Mathematics 3 15
+What is 2 + 2?
+4
+3
+5
+22
+A
+What is the value of Pi (approx)?
+3.14
+3.00
+2.14
+4.14
+A
+A triangle has how many sides?
+3
+4
+2
+5
+A
+DS121 Bio_writes basics_of_science Biology 2 1
+
+True
+False
+-
+-
+A
+Do we need food to survive?
+True
+False
+-
+-
+A
+PM521 Punctation_marks Mcqs English 4 4
+, means___?
+Adding minor pause.
+remove pause.
+none
+both
+a
+..._____?
+Ellipses
+comma
+dash
+question marks
+A
+- is a hyphen?
+True
+False
+-
+-
+A
+Which punctuation marks adds some pause before adding an extra information?
+Question marks
+comma
+dash
+full stop
+C
+U124 Blanks mcqs Ursu 2 2
+Qomi shayar _____?
+Quaid-e-Azam
+Allama iqbal
+none
+both
+B
+Kya Pakistan Quaid-e-Azam nay banaya?
+True
+False
+-
+-
+a
+Ilm102 u_mcqs ilm General_knowledge 2 2
+What is the national language of Pakistan?
+English
+Punjabi
+Urdu
+Sindhi
+C
+Is Allama iqbal the founder of Pakistan?
+A
+false
+none
+both
+A

@@ -1,0 +1,6 @@
+A21 Admin 1234 admin 0300-3624166 hod
+T21 Teacher pass123 teacher 0330-5765764 head
+S21 Student abc123 student 0323-1526453 CR
+3221 Himayal 342we student 0300-74717981 BSDS
+323 SAMI 121 student 0300-1798734 BSCS
+zuha12 ZUHA 12345 student 09383744646 gr
